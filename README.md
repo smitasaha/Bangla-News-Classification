@@ -13,7 +13,7 @@ fuses their frozen mean-pooled features (3 x 768 = 2,304-d) with an L2-regulariz
 | mBERT | 0.9184 | 0.9038 |
 
 ## Trained model
-Hugging Face: [link to be added]
+Hugging Face: [https://huggingface.co/spaces/Mosharof6050/text-domain-classification]
 
 ## Setup
 Python 3.11, PyTorch 2.9.1, Transformers 5.22.2.
