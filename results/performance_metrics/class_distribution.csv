@@ -1,0 +1,10 @@
+﻿label,train_count,train_pct,validation_count,validation_pct,test_count,test_pct
+"business, economics and finances",2346,3.6,414,3.6,689,3.6
+"crime, law and justice",10191,15.63,1798,15.62,2994,15.65
+education,8309,12.74,1466,12.74,2437,12.73
+"entertainment, arts, culture and media",8692,13.33,1534,13.33,2560,13.38
+environment,2957,4.53,522,4.54,834,4.36
+others,5506,8.44,972,8.45,1620,8.47
+politics,17141,26.29,3025,26.29,5039,26.33
+science and technology,1975,3.03,349,3.03,582,3.04
+sports,8093,12.41,1428,12.41,2382,12.45

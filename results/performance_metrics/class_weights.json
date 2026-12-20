@@ -1,0 +1,64 @@
+{
+  "formula": "w_c = N / (C * n_c)",
+  "source": "processed train.csv only",
+  "n_train": 64250,
+  "num_classes": 9,
+  "by_id": {
+    "0": {
+      "label": "politics",
+      "count": 16986,
+      "weight": 0.4202807540850635
+    },
+    "1": {
+      "label": "education",
+      "count": 8205,
+      "weight": 0.8700656781095538
+    },
+    "2": {
+      "label": "sports",
+      "count": 8060,
+      "weight": 0.8857182244279018
+    },
+    "3": {
+      "label": "entertainment, arts, culture and media",
+      "count": 8220,
+      "weight": 0.868477967018113
+    },
+    "4": {
+      "label": "crime, law and justice",
+      "count": 10101,
+      "weight": 0.7067507067507067
+    },
+    "5": {
+      "label": "environment",
+      "count": 2926,
+      "weight": 2.4398116503379663
+    },
+    "6": {
+      "label": "business, economics and finances",
+      "count": 2321,
+      "weight": 3.075781511800469
+    },
+    "7": {
+      "label": "science and technology",
+      "count": 1965,
+      "weight": 3.6330223353124116
+    },
+    "8": {
+      "label": "others",
+      "count": 5466,
+      "weight": 1.3060535837703786
+    }
+  },
+  "weights_in_id_order": [
+    0.4202807540850635,
+    0.8700656781095538,
+    0.8857182244279018,
+    0.868477967018113,
+    0.7067507067507067,
+    2.4398116503379663,
+    3.075781511800469,
+    3.6330223353124116,
+    1.3060535837703786
+  ]
+}

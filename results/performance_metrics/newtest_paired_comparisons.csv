@@ -1,0 +1,4 @@
+comparison,type,gain,ci95_low,ci95_high
+A_avg_banglabert+xlm_roberta vs banglabert,pre-planned,0.0031,0.0004,0.0058
+B_feature_LR_mean vs banglabert,pre-planned,0.005,0.0017,0.0085
+B_feature_LR_mean vs A_avg_banglabert+xlm_roberta,additional (exploratory),0.0019,-0.0012,0.0052

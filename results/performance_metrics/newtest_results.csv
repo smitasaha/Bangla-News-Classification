@@ -1,0 +1,6 @@
+system,n,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,old_test_macro_f1,change_vs_old
+banglabert,16792,0.9586,0.9512,0.9469,0.949,0.9586,0.894,0.055
+mbert,16792,0.9184,0.9001,0.9081,0.9038,0.9187,0.8608,0.043
+xlm_roberta,16792,0.9434,0.9324,0.9256,0.9287,0.9434,0.8813,0.0474
+A_avg_banglabert+xlm_roberta,16792,0.9613,0.9551,0.9493,0.9521,0.9613,0.8984,0.0537
+B_feature_LR_mean,16792,0.9638,0.9455,0.9635,0.954,0.964,0.9008,0.0532

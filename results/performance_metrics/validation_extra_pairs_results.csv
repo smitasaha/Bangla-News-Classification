@@ -1,0 +1,7 @@
+system,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+banglabert,0.95,0.9449,0.9379,0.9413,0.95
+xlm_roberta,0.9338,0.9251,0.9193,0.9217,0.9337
+mbert,0.9056,0.8913,0.8964,0.8935,0.9058
+A_avg_banglabert+xlm_roberta,0.9522,0.9486,0.9403,0.9443,0.9522
+X1_avg_banglabert+mbert,0.9503,0.9444,0.9394,0.9419,0.9503
+X2_avg_xlm_roberta+mbert,0.9364,0.9264,0.9249,0.9253,0.9363

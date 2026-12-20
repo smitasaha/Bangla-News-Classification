@@ -1,0 +1,7 @@
+comparison,gain,ci95_low,ci95_high
+X1_avg_banglabert+mbert vs banglabert,0.0042,0.002,0.0065
+X2_avg_xlm_roberta+mbert vs banglabert,-0.0149,-0.0196,-0.0104
+X1_avg_banglabert+mbert vs A_avg_banglabert+xlm_roberta,0.0011,-0.001,0.0034
+X2_avg_xlm_roberta+mbert vs A_avg_banglabert+xlm_roberta,-0.018,-0.0218,-0.0144
+X1_avg_banglabert+mbert vs B_feature_LR_mean (reference),-0.0008,-0.0038,0.0023
+X2_avg_xlm_roberta+mbert vs B_feature_LR_mean (reference),-0.0199,-0.0239,-0.016

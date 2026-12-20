@@ -1,0 +1,12 @@
+﻿torch==2.9.1
+transformers==5.22.2
+scikit-learn==1.9.1
+pandas==3.1.1
+numpy
+scipy
+joblib
+safetensors
+tqdm
+matplotlib
+sentencepiece
+protobuf

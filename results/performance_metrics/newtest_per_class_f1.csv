@@ -1,0 +1,10 @@
+﻿,banglabert,mbert,xlm_roberta,A_avg_banglabert+xlm_roberta,B_feature_LR_mean
+politics,0.959,0.925,0.945,0.961,0.965
+education,0.962,0.9,0.944,0.965,0.967
+sports,0.979,0.964,0.975,0.98,0.982
+"entertainment, arts, culture and media",0.963,0.923,0.948,0.967,0.97
+"crime, law and justice",0.963,0.935,0.953,0.966,0.969
+environment,0.903,0.787,0.864,0.905,0.889
+"business, economics and finances",0.927,0.906,0.89,0.923,0.929
+science and technology,0.925,0.906,0.901,0.939,0.947
+others,0.961,0.888,0.939,0.963,0.969

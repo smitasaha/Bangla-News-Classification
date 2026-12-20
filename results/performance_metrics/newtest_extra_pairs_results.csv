@@ -1,0 +1,8 @@
+system,type,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+banglabert,pre-planned,0.9586,0.9512,0.9469,0.949,0.9586
+xlm_roberta,pre-planned,0.9434,0.9324,0.9256,0.9287,0.9434
+mbert,pre-planned,0.9184,0.9001,0.9081,0.9038,0.9187
+A_avg_banglabert+xlm_roberta,pre-planned,0.9613,0.9551,0.9493,0.9521,0.9613
+X1_avg_banglabert+mbert,EXPLORATORY,0.9621,0.9543,0.9523,0.9532,0.9621
+X2_avg_xlm_roberta+mbert,EXPLORATORY,0.9467,0.9355,0.9329,0.9341,0.9467
+B_feature_LR_mean (reference),pre-planned,0.9638,0.9455,0.9635,0.954,0.964
