@@ -1,7 +1,6 @@
 ﻿# Data
 
-The dataset is not included in this repository.
-Place the labeled CSV files in `data/labeled/` with columns `text` and `label`:
-train.csv, validation.csv, test.csv.
+The dataset is not included in this repository. You can find the dataset in the following link.
+[https://www.kaggle.com/datasets/smitasaha/bangla-news-classification-dataset]
 
-Dataset name, source and license: [to be filled in].
+
